@@ -1,0 +1,65 @@
+body {
+  background: linear-gradient(pink, purple);
+  font-family: Arial;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.container {
+  background: white;
+  padding: 40px;
+  text-align: center;
+  border-radius: 20px;
+}
+
+h1 {
+  color: deeppink;
+}
+
+.switch {
+  position: relative;
+  display: inline-block;
+  width: 60px;
+  height: 30px;
+}
+
+.switch input {
+  display: none;
+}
+
+.slider {
+  position: absolute;
+  cursor: pointer;
+  background: gray;
+  inset: 0;
+  border-radius: 30px;
+}
+
+.slider:before {
+  content: "";
+  position: absolute;
+  height: 22px;
+  width: 22px;
+  left: 4px;
+  bottom: 4px;
+  background: white;
+  border-radius: 50%;
+  transition: 0.4s;
+}
+
+input:checked + .slider {
+  background: deeppink;
+}
+
+input:checked + .slider:before {
+  transform: translateX(30px);
+}
+
+.wish {
+  display: none;
+  color: deeppink;
+  margin-top: 20px;
+  font-size: 20px;
+}
